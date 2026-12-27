@@ -9,4 +9,6 @@ Game bắn súng góc nhìn thứ nhất, chơi trên trình duyệt, 6 bản đ
 - Máy người tạo phòng làm chủ phòng: đóng thẻ trình duyệt là phòng tan.
 - Người chơi nối thẳng tới máy chủ phòng (WebRTC), nên các máy trong phòng có thể thấy địa chỉ mạng của nhau. Một số mạng công ty chặn kiểu nối này thì không vào được phòng.
 
+Không vào được phòng thì mở [trang kiểm tra máy và mạng](https://huyjr-hub.github.io/HuyJr-Hub.github.io-BietDoiBQ/kiem-tra.html).
+
 Nguồn mô hình, âm thanh và giấy phép: [NGUON.txt](NGUON.txt).
