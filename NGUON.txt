@@ -1,0 +1,34 @@
+NGUỒN MÔ HÌNH VÀ ÂM THANH (giữ file này khi chia sẻ game)
+
+Súng (đã đổi cỡ ảnh, gộp lưới, đổi màu; tạo bản ít đa giác)
+- AK-47: "AKM | Free Lowpoly" - Vlasov Daniil, CC BY 4.0 - https://sketchfab.com/3d-models/akm-free-lowpoly-409c8845a8034f92b860fdff752dc2dc
+- M4A1: "Classic M4" - SpatialNeglect, CC BY 4.0 - https://sketchfab.com/3d-models/classic-m4-31a6d8c46eae4750bcf3458dee2d4b45
+- MP5: "MP5 Submachine Gun" - Rotuma, CC BY 4.0 - https://sketchfab.com/3d-models/mp5-submachine-gun-a73b61932a0e4eecb5db5c63c158aa24
+- M870: "Remington 870 Police Magnum" - 8sianDude, CC BY 4.0 - https://sketchfab.com/3d-models/remington-870-police-magnum-12-gauge-shotgun-eea11de7e9d24b6683962b8388c319eb
+- AWM: "AWM" - kennysergoff, CC BY 4.0 - https://sketchfab.com/3d-models/awm-e6f53c256bf844dabaa51a370b4496c6
+- Desert Eagle: "Desert Eagle" - ELIZION, CC BY 4.0 - https://sketchfab.com/3d-models/desert-eagle-cabde59f5cf24effaf80536e35d04e95
+- Glock: "Low-Poly G17" - TastyTony, CC BY 4.0 - https://sketchfab.com/3d-models/low-poly-g17-60efc54ac59e47d18bdff94b2f5144ff
+- Walther P38: "Service Pistol" - Mateusz Sadek (Poly Haven), CC0 - https://polyhaven.com/a/service_pistol
+- Súng ổ quay: "Monster Hunter's .666 Cal Revolver" - Mateusz Woliński, CC BY 4.0 - https://sketchfab.com/3d-models/monster-hunters-666-cal-revolver-7c374cf2cf0a434eb6428bef6a6b495b
+- PM-9: "Minebea PM-9 (M9) Machine Pistol" - 8sianDude, CC BY 4.0 (đã xoá hình dán trên báng) - https://sketchfab.com/3d-models/minebea-pm-9-m9-machine-pistol-9f37aafc02f44e07967703c30e0ec22b
+- AA-12: "AA-12 Redesign" - Naudaff3D, CC BY 4.0 - https://sketchfab.com/3d-models/aa-12-redesign-c68a127798084ca7b302d6066bc23a25
+- Type 89: "Howa Type 89 Assault Rifle" - 8sianDude, CC BY 4.0 - https://sketchfab.com/3d-models/howa-type-89-assault-rifle-40ed169fba7d478190f1ad57a42857a3
+- G3: "HK G3 Rifle" - Ulrik Langvandsbråten, CC BY 4.0 - https://sketchfab.com/3d-models/hk-g3-rifle-game-ready-2cd63366353b4e8fbc9eff81b1fe922f
+- Bullpup U73: "Bullpup Assault Rifle" - hunter26, CC BY 4.0 (đã làm sáng ảnh màu) - https://sketchfab.com/3d-models/bullpup-assault-rifle-f46e4deb834c45de9c58474fc0d358c4
+- M60: "M60" - Matej Ondra, CC BY 4.0 - https://sketchfab.com/3d-models/m60-free-game-ready-3bd29c932abf42078d0f757d9553cadf
+- Minigun: "Minigun M-134" - Nik Vega, CC BY 4.0 - https://sketchfab.com/3d-models/minigun-m-134-2961cd5d09844921b045761108956470
+- SPR A3G: "FN SPR A3G" - 8sianDude, CC BY 4.0 - https://sketchfab.com/3d-models/fn-spr-a3g-9931c4b26dab4a878cdff7989731d25b
+- Dao, lựu đạn: TMC, CC0 - https://github.com/zees-games/fc-weapons
+Bản đã chỉnh trục và tách băng đạn lấy từ https://github.com/zees-games/fc-weapons và https://github.com/GriiVenn-LVN/strike-arena
+Giấy phép CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+Tay góc nhìn thứ nhất: Microsoft Rocketbox Avatar Library, bản dựng của https://github.com/vvanghelue/mini-cry (đã làm mịn lưới, đổi màu găng, thêm đồng hồ). Mã đặt tay phỏng theo dự án này (ISC).
+  MIT License. Copyright (c) 2020 Microsoft. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Tiếng súng: The Free Firearm Sound Library (Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney), CC0 - https://opengameart.org/content/the-free-firearm-sound-library
+  Một phần tiếng M4A1, P38, PM-9: Michel Baradari (apollo-music.de), CC BY 3.0. Bản cắt ghép của fc-weapons.
+Tiếng thay đạn, lên đạn: wadaltmon, NoonerBear, nikkolaus, Zott820, TotallyPhilip, huddwink, serøutōnin--deprivəd, Guy_Personface (Freesound), CC0
+Tiếng nổ, choáng, khói: EZduzziteh, teeeece, bart (OpenGameArt), CC0
+
+Lính giáp: "Vanguard" của Mixamo (Adobe), từ bộ ví dụ three.js. 12 nhân vật còn lại: Microsoft Rocketbox Avatar Library, MIT License, Copyright (c) 2020 Microsoft (nội dung giấy phép ở mục tay bên trên), bản glTF của https://github.com/ch-bas/rocketbox-threejs (MIT). Đã rút gọn, nhuộm xanh quân phục, xoá cờ và chữ, thêm chữ BQ.
+ Bản đồ, C4 và các âm thanh còn lại tự dựng.
